@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "test": "run test/prub1.ts"
+    "test": "npm run test/prub1.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

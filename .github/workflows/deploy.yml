@@ -2,6 +2,9 @@ name: Pruebas y publicacion
 
 on:
   push:
+    branches:
+      - main
+      - dev
   pull_request:
   workflow_dispatch:
 
@@ -26,7 +29,7 @@ jobs:
         run: npm ci
 
       - name: Ejecutar pruebas
-        run: npm run test:frontend
+        run: npm run test
 
   docker:
     name: Construir y publicar en Docker Hub
